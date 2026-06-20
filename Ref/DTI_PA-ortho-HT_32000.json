@@ -18,6 +18,7 @@
 	"ProtocolName": "DTI_PA-ortho-HT",
 	"ScanningSequence": "SE\\EP",
 	"SequenceVariant": "NONE",
+	"PulseSequenceType": "Spin Echo EPI",
 	"ScanOptions": "PFP\\NONE\\S2_0",
 	"SequenceName": "SEEPI2D+0.7",
 	"ImageType": ["ORIGINAL", "PRIMARY", "GDC"],
@@ -47,5 +48,5 @@
 		0	],
 	"InPlanePhaseEncodingDirectionDICOM": "COL",
 	"ConversionSoftware": "dcm2niix",
-	"ConversionSoftwareVersion": "v1.0.20260416"
+	"ConversionSoftwareVersion": "v1.0.20260620"
 }

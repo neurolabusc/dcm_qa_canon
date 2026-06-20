@@ -18,11 +18,12 @@
 	"ProtocolName": "SAG_DTI_PA-ALL_20d",
 	"ScanningSequence": "SE\\EP",
 	"SequenceVariant": "NONE",
+	"PulseSequenceType": "Spin Echo EPI",
 	"ScanOptions": "PFP\\NONE\\S2_0",
 	"SequenceName": "SEEPI2D+0.7",
 	"ImageType": ["ORIGINAL", "PRIMARY", "GDC"],
 	"SeriesNumber": 39000,
-	"AcquisitionTime": "12:46:7.000000",
+	"AcquisitionTime": "12:46:07.000000",
 	"AcquisitionNumber": 38,
 	"SliceThickness": 3,
 	"SpacingBetweenSlices": 3,
@@ -47,5 +48,5 @@
 		-0.922842	],
 	"InPlanePhaseEncodingDirectionDICOM": "ROW",
 	"ConversionSoftware": "dcm2niix",
-	"ConversionSoftwareVersion": "v1.0.20260416"
+	"ConversionSoftwareVersion": "v1.0.20260620"
 }
